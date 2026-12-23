@@ -13,3 +13,7 @@ This repository contains documentation only—not website source code.
 - [Execution roadmap](docs/execution-roadmap.md)
 
 Core signature: **Engineering you can own and understand.**
+
+## FIELD NOTES content library
+
+The first batch of 12 draft posts is in [docs/field-notes](docs/field-notes/README.md). All are drafts for review before publishing.
